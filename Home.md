@@ -1,0 +1,3 @@
+Welcome to the movie-matchmaker wiki!
+
+This is Katelyn Stringer and Alex Riley's class project for the Spring 2018 STAT 689: Statistical Computing with R & Python course. We created an algorithm that uses collaborative filtering to suggest movies to you based on a small subset of the MovieLens database. Please see the Readme for a more thorough description of the scripts and notebooks in this repository.
